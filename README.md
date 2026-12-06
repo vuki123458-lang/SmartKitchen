@@ -1,5 +1,7 @@
 # SmartKitchen
 
+**[Download SmartKitchen.apk for Android](https://github.com/vuki123458-lang/SmartKitchen/releases/download/v1.3.0/SmartKitchen.apk)**
+
 SmartKitchen is a Flutter app for a fridge-mounted Android tablet and the phones in the same household. It opens in Serbian Latin. Use **Podešavanja → Prikaz → Jezik** to switch to English.
 
 ## Install the APK
