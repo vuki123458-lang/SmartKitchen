@@ -1,0 +1,6127 @@
+[
+  {
+    "id": "crepes",
+    "sr": "Palačinke sa džemom",
+    "en": "Jam crêpes",
+    "descSr": "Tanke palačinke sa džemom od voća.",
+    "descEn": "Thin crêpes rolled with fruit jam.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "serbian",
+    "prep": 12,
+    "cook": 15,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "flour",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 350.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 100.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 15.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "jam",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Umuti jaja sa mlekom, vodom, brašnom i solju do glatke smese.",
+        "en": "Whisk the eggs, milk, water, flour and salt until smooth.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej tiganj, premaži ga tankim slojem ulja i peci tanke palačinke oko minut po strani.",
+        "en": "Heat and lightly oil a skillet, then cook thin crêpes for about one minute per side.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Premaži tople palačinke džemom i urolaj.",
+        "en": "Spread warm crêpes with jam and roll them up.",
+        "uses": [
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/crepes.jpg"
+  },
+  {
+    "id": "omelet",
+    "sr": "Omlet sa spanaćem i sirom",
+    "en": "Spinach and feta omelet",
+    "descSr": "Mekani omlet sa zelenim listovima i belim sirom.",
+    "descEn": "A soft omelet folded around greens and feta.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "mediterranean",
+    "prep": 7,
+    "cook": 8,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "spinach",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "feta",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "freshcheese"
+        ]
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 15.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "U tiganju na ulju uveni opran spanać. Premesti na tanjir.",
+        "en": "Wilt the washed spinach in oil and transfer it to a plate.",
+        "uses": [
+          1,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti jaja sa solju i biberom. Ispeci dva omleta na umerenoj vatri, dok se jaja ne stegnu.",
+        "en": "Beat eggs with salt and pepper. Cook two omelets over medium heat until the eggs are set.",
+        "uses": [
+          0,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Podeli spanać i izmrvljeni sir po omletima, preklopi i posluži.",
+        "en": "Divide spinach and crumbled feta between the omelets, fold and serve.",
+        "uses": [
+          2
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/omelet.jpg"
+  },
+  {
+    "id": "ovats",
+    "sr": "Ovsena kaša sa jabukom",
+    "en": "Apple cinnamon porridge",
+    "descSr": "Topla ovsena kaša sa jabukom i cimetom.",
+    "descEn": "Warm oats with apple and cinnamon.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 7,
+    "cook": 9,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 550.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 150.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "apple",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": [
+          "pear"
+        ]
+      },
+      {
+        "ingredient": "cinnamon",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 25.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej mleko i vodu, dodaj ovsene pahuljice i kuvaj na tihoj vatri uz mešanje.",
+        "en": "Warm the milk and water, add oats and simmer while stirring.",
+        "uses": [
+          0,
+          1,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj narendane jabuke i cimet, pa kuvaj još oko šest minuta do željene gustine.",
+        "en": "Add grated apples and cinnamon and simmer about six more minutes to the desired thickness.",
+        "uses": [
+          3,
+          4
+        ],
+        "timer": 6
+      },
+      {
+        "sr": "Podeli u činije i dodaj med.",
+        "en": "Spoon into bowls and drizzle with honey.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/ovats.jpg"
+  },
+  {
+    "id": "gibanica",
+    "sr": "Gibanica",
+    "en": "Serbian gibanica",
+    "descSr": "Gužvane kore sa belim sirom i zlatnom koricom.",
+    "descEn": "Crinkled filo layered with feta and baked until golden.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "serbian",
+    "prep": 15,
+    "cook": 40,
+    "difficulty": "medium",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "filo",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "feta",
+        "quantity": 300.0,
+        "unit": "g",
+        "alternatives": [
+          "freshcheese"
+        ]
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 250.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 45.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "water",
+        "quantity": 100.0,
+        "unit": "ml",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 190 °C. Izmrvi sir i umešaj jaja, jogurt i vodu.",
+        "en": "Heat oven to 190 °C. Crumble feta and mix with the eggs, yogurt and water.",
+        "uses": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Naulji pleh i obloži ga korom. Ostale kore blago izgužvaj, umači u nadev i slaži. Prekrij poslednjom korom i premaži uljem.",
+        "en": "Oil a tray and line it with filo. Crumple and dip the remaining sheets in filling and layer. Top with the final sheet and brush with oil.",
+        "uses": [
+          0,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci 35–40 minuta dok ne porumeni i sredina dostigne 74 °C. Odmori 10 minuta pre sečenja.",
+        "en": "Bake 35–40 minutes until golden and the center reaches 74 °C. Rest 10 minutes before slicing.",
+        "uses": [],
+        "timer": 40
+      }
+    ],
+    "photo": "assets/photos/gibanica.jpg"
+  },
+  {
+    "id": "shakshuka",
+    "sr": "Šakšuka",
+    "en": "Shakshuka",
+    "descSr": "Jaja kuvana u začinjenom sosu od paradajza.",
+    "descEn": "Eggs gently cooked in a spiced tomato sauce.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "mediterranean",
+    "prep": 10,
+    "cook": 20,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 800.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Omekšaj seckani luk i papriku na ulju. Dodaj beli luk i začine na 30 sekundi.",
+        "en": "Soften chopped onion and pepper in oil. Stir in garlic and spices for 30 seconds.",
+        "uses": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj paradajz i so. Krčkaj 10 minuta da se sos zgusne.",
+        "en": "Add tomatoes and salt. Simmer 10 minutes to thicken.",
+        "uses": [
+          1,
+          8
+        ],
+        "timer": 10
+      },
+      {
+        "sr": "Napravi udubljenja i razbij jaja u sos. Poklopi i kuvaj dok se belanca i žumanca ne stegnu. Pospi peršunom.",
+        "en": "Make wells and crack the eggs into the sauce. Cover and cook until whites and yolks are set. Finish with parsley.",
+        "uses": [
+          0,
+          9
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/shakshuka.jpg"
+  },
+  {
+    "id": "avocado-toast",
+    "sr": "Tost sa avokadom",
+    "en": "Avocado toast",
+    "descSr": "Hrskavi tost sa zgnječenim avokadom i limunom.",
+    "descEn": "Crunchy toast with mashed avocado and lemon.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 10,
+    "cook": 4,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "toaster",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "avocado",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 10.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Tostiraj hleb dok ne postane hrskav.",
+        "en": "Toast the bread until crisp.",
+        "uses": [
+          0
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Izgnječi avokado sa limunovim sokom, solju i biberom.",
+        "en": "Mash avocado with lemon juice, salt and pepper.",
+        "uses": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Namaži tost i prelij sa nekoliko kapi ulja.",
+        "en": "Spread over the toast and finish with a little oil.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/avocado-toast.jpg"
+  },
+  {
+    "id": "granola",
+    "sr": "Jogurt sa domaćom granolom",
+    "en": "Yogurt with homemade granola",
+    "descSr": "Hrskave ovsene pahuljice uz jogurt i bobice.",
+    "descEn": "Crunchy baked oats with yogurt and berries.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 8,
+    "cook": 20,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "nuts"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "quantity": 170.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "walnut",
+        "quantity": 50.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 35.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 15.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 600.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "berries",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": [
+          "strawberry"
+        ]
+      },
+      {
+        "ingredient": "cinnamon",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 165 °C. Pomešaj ovas, seckane orahe, med, ulje i cimet.",
+        "en": "Heat oven to 165 °C. Mix oats, chopped walnuts, honey, oil and cinnamon.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Rasporedi na pleh i peci oko 20 minuta, jednom promešaj. Ostavi da se ohladi i postane hrskavo.",
+        "en": "Spread on a tray and bake about 20 minutes, stirring once. Cool until crunchy.",
+        "uses": [],
+        "timer": 20
+      },
+      {
+        "sr": "Dodaj granolu u jogurt sa odmrznutim bobicama.",
+        "en": "Serve granola over yogurt with thawed berries.",
+        "uses": [
+          4,
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/granola.jpg"
+  },
+  {
+    "id": "french-toast",
+    "sr": "Prženice sa cimetom",
+    "en": "Cinnamon French toast",
+    "descSr": "Meki hleb u jajima, zapečen na maslacu.",
+    "descEn": "Bread dipped in custard and browned in butter.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 8,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 180.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cinnamon",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 30.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 30.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "U plitkoj činiji umuti jaja, mleko i cimet.",
+        "en": "Whisk eggs, milk and cinnamon in a shallow bowl.",
+        "uses": [
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umači kriške s obe strane i prži na maslacu na srednjoj vatri dok obe strane ne porumene i jaja se stegnu.",
+        "en": "Dip both sides of each slice and fry in butter over medium heat until golden and the eggs are set.",
+        "uses": [
+          0,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Posluži toplo sa medom.",
+        "en": "Serve warm with honey.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/french-toast.jpg"
+  },
+  {
+    "id": "proja",
+    "sr": "Proja sa sirom",
+    "en": "Serbian cornmeal and cheese bake",
+    "descSr": "Zlatna proja sa belim sirom i jogurtom.",
+    "descEn": "Golden cornmeal bake with feta and yogurt.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "serbian",
+    "prep": 10,
+    "cook": 28,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "cornmeal",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "flour",
+        "quantity": 80.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "baking",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 3.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 280.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 60.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "feta",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": [
+          "freshcheese"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 200 °C. Pomešaj kukuruzno i pšenično brašno sa praškom za pecivo.",
+        "en": "Heat oven to 200 °C. Mix cornmeal, flour and baking powder.",
+        "uses": [
+          0,
+          1,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti jaja, jogurt i ulje, umešaj u brašno pa dodaj izmrvljen sir.",
+        "en": "Whisk eggs, yogurt and oil, stir into the flour and fold in crumbled feta.",
+        "uses": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Sipaj u obložen mali pleh i peci 25–28 minuta do zlatne korice i 74 °C u sredini. Odmori pa iseci.",
+        "en": "Pour into a lined small pan and bake 25–28 minutes until golden and 74 °C at the center. Rest and slice.",
+        "uses": [],
+        "timer": 28
+      }
+    ],
+    "photo": "assets/photos/proja.jpg"
+  },
+  {
+    "id": "scrambled",
+    "sr": "Kajgana sa paradajzom",
+    "en": "Scrambled eggs with tomatoes",
+    "descSr": "Kremasta kajgana uz dinstani paradajz.",
+    "descEn": "Soft scrambled eggs with sautéed tomatoes.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "serbian",
+    "prep": 5,
+    "cook": 9,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 320.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 20.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bread",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseckaj paradajz i dinstaj na polovini maslaca dok deo tečnosti ne ispari.",
+        "en": "Chop the tomatoes and sauté in half the butter until some liquid evaporates.",
+        "uses": [
+          1,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti jaja sa solju, dodaj preostali maslac i mešaj na tihoj vatri dok se jaja ne stegnu.",
+        "en": "Beat eggs with salt. Add the remaining butter and stir over low heat until the eggs are set.",
+        "uses": [
+          0,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pospi peršunom i posluži uz hleb.",
+        "en": "Top with parsley and serve with bread.",
+        "uses": [
+          3,
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/scrambled.jpg"
+  },
+  {
+    "id": "chia",
+    "sr": "Čia puding sa bobicama",
+    "en": "Berry chia pudding",
+    "descSr": "Puding koji se stegne preko noći.",
+    "descEn": "An overnight pudding topped with berries.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 10,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "bowl",
+      "fridge"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "chia",
+        "quantity": 65.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 480.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 25.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      },
+      {
+        "ingredient": "vanilla",
+        "quantity": 4.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "berries",
+        "quantity": 220.0,
+        "unit": "g",
+        "alternatives": [
+          "strawberry"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Pomešaj čia semenke, mleko, med i vanilu. Ponovo promešaj posle 10 minuta.",
+        "en": "Mix chia, milk, honey and vanilla. Stir again after 10 minutes.",
+        "uses": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Poklopi i ostavi u frižideru najmanje četiri sata ili preko noći.",
+        "en": "Cover and chill at least four hours or overnight.",
+        "uses": [],
+        "timer": 0
+      },
+      {
+        "sr": "Podeli u čaše i dodaj odmrznute bobice.",
+        "en": "Divide into glasses and top with thawed berries.",
+        "uses": [
+          4
+        ],
+        "timer": 0
+      }
+    ],
+    "rest": 240,
+    "photo": "assets/photos/chia.jpg"
+  },
+  {
+    "id": "banana-pancakes",
+    "sr": "Palačinkice sa bananom",
+    "en": "Banana pancakes",
+    "descSr": "Male vazdušaste palačinke sa zrelom bananom.",
+    "descEn": "Fluffy small pancakes made with ripe bananas.",
+    "servings": 4,
+    "slot": "breakfast",
+    "cuisine": "international",
+    "prep": 10,
+    "cook": 15,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "banana",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 220.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "flour",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "baking",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 12.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 25.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Izgnječi banane i umuti sa jajima i mlekom.",
+        "en": "Mash bananas and whisk with the eggs and milk.",
+        "uses": [
+          0,
+          1,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj brašno i prašak za pecivo. Mešaj tek dok se brašno ne sjedini.",
+        "en": "Add flour and baking powder and mix just until combined.",
+        "uses": [
+          3,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci male porcije na nauljenom tiganju oko dva minuta po strani. Prelij medom.",
+        "en": "Cook small scoops in an oiled skillet for about two minutes per side. Drizzle with honey.",
+        "uses": [
+          5,
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/banana-pancakes.jpg"
+  },
+  {
+    "id": "sarma",
+    "sr": "Sarma",
+    "en": "Serbian cabbage rolls",
+    "descSr": "Kiseli kupus punjen junetinom i pirinčem.",
+    "descEn": "Fermented cabbage rolls with beef and rice.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 35,
+    "cook": 110,
+    "difficulty": "advanced",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "pan"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "sourcabbage",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "beef",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "rice",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bay",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 650.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Ako je kupus preslan, isperi i stanji zadebljale žile. Omekšaj seckani luk i beli luk na ulju, pa umešaj papriku.",
+        "en": "Rinse overly salty leaves and trim thick ribs. Soften chopped onion and garlic in oil, then stir in paprika.",
+        "uses": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pomešaj luk sa mlevenom junetinom, ispranim sirovim pirinčem i biberom. Savij nadev u listove sa zatvorenim krajevima.",
+        "en": "Combine onion with beef, rinsed raw rice and pepper. Roll the filling in the leaves, tucking the ends in.",
+        "uses": [
+          1,
+          2,
+          9
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Složi u šerpu, dodaj lovor i vodu gotovo do vrha sarmi. Poklopljeno krčkaj oko 105 minuta, dok pirinač ne omekša i nadev dostigne 71 °C.",
+        "en": "Pack rolls in a pot, add bay and enough water to almost cover. Simmer covered about 105 minutes until rice is tender and filling reaches 71 °C.",
+        "uses": [
+          7,
+          8
+        ],
+        "timer": 105
+      }
+    ],
+    "photo": "assets/photos/sarma.jpg"
+  },
+  {
+    "id": "pasulj",
+    "sr": "Pasulj na kašiku",
+    "en": "Serbian white bean stew",
+    "descSr": "Gust domaći pasulj sa šargarepom i lovorom.",
+    "descEn": "A thick bean stew with carrots and bay leaf.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 12,
+    "cook": 35,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "pan"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "beans",
+        "quantity": 700.0,
+        "unit": "g",
+        "alternatives": [
+          "blackbeans"
+        ]
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bay",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 650.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Izdinstaj luk i šargarepu na ulju. Dodaj beli luk i papriku i odmah promešaj.",
+        "en": "Sauté onion and carrots in oil. Stir in chopped garlic and paprika.",
+        "uses": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj oceđen pasulj, lovor i vodu. Krčkaj 30 minuta.",
+        "en": "Add drained beans, bay and water. Simmer 30 minutes.",
+        "uses": [
+          0,
+          6,
+          7
+        ],
+        "timer": 30
+      },
+      {
+        "sr": "Izvadi lovor, izgnječi kutlaču pasulja u šerpi i začini solju i biberom.",
+        "en": "Remove bay leaves, mash a ladleful of beans in the pot, then season with salt and pepper.",
+        "uses": [
+          8,
+          9
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/pasulj.jpg"
+  },
+  {
+    "id": "cufte",
+    "sr": "Ćufte u paradajz sosu",
+    "en": "Serbian meatballs in tomato sauce",
+    "descSr": "Sočne ćufte krčkane u paradajz sosu.",
+    "descEn": "Juicy meatballs simmered in tomato sauce.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 18,
+    "cook": 30,
+    "difficulty": "medium",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "beef",
+        "quantity": 550.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "breadcrumbs",
+        "quantity": 55.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 140.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "passata",
+        "quantity": 650.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Umesi junetinu, jaje, prezle, polovinu luka, peršun, so i biber. Oblikuj 16 ćufti.",
+        "en": "Mix beef, egg, crumbs, half the onion, parsley, salt and pepper. Shape 16 meatballs.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zapeci ćufte u ulju, izvadi ih i omekšaj preostali luk i beli luk u tiganju.",
+        "en": "Brown the meatballs in oil, remove, then soften the remaining onion and garlic in the pan.",
+        "uses": [
+          4,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Sipaj paradajz, vrati ćufte i krčkaj oko 22 minuta do 71 °C u sredini.",
+        "en": "Add tomato passata, return meatballs and simmer about 22 minutes, until they reach 71 °C inside.",
+        "uses": [
+          5
+        ],
+        "timer": 22
+      }
+    ],
+    "photo": "assets/photos/cufte.jpg"
+  },
+  {
+    "id": "chicken-rice",
+    "sr": "Piletina sa pirinčem",
+    "en": "One-pan chicken and rice",
+    "descSr": "Pilav sa sočnom piletinom i slatkom paprikom.",
+    "descEn": "Rice pilaf with tender chicken and bell pepper.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 26,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "chicken",
+        "quantity": 550.0,
+        "unit": "g",
+        "alternatives": [
+          "thigh"
+        ]
+      },
+      {
+        "ingredient": "rice",
+        "quantity": 260.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "water",
+        "quantity": 620.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci piletinu na kocke, začini i kratko zapeci u polovini ulja. Odloži je na čist tanjir.",
+        "en": "Cube chicken, season and briefly brown in half the oil. Transfer to a clean plate.",
+        "uses": [
+          0,
+          4,
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Omekšaj seckani luk i papriku na preostalom ulju. Dodaj opran pirinač i promešaj.",
+        "en": "Soften chopped onion and pepper in the remaining oil. Add rinsed rice and stir.",
+        "uses": [
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj vodu i vrati piletinu. Poklopi i kuvaj oko 20 minuta dok pirinač ne omekša i piletina ne dostigne 74 °C.",
+        "en": "Add water and return chicken. Cover and cook about 20 minutes until the rice is tender and chicken reaches 74 °C.",
+        "uses": [
+          5
+        ],
+        "timer": 20
+      }
+    ],
+    "photo": "assets/photos/chicken-rice.jpg"
+  },
+  {
+    "id": "bolognese",
+    "sr": "Testenina bolonjeze",
+    "en": "Pasta Bolognese",
+    "descSr": "Bogati sos od junetine i paradajza sa testeninom.",
+    "descEn": "A rich beef and tomato ragù tossed with pasta.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "italian",
+    "prep": 15,
+    "cook": 50,
+    "difficulty": "medium",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "pan"
+    ],
+    "allergens": [
+      "celery",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "pasta",
+        "quantity": 360.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "beef",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "celery",
+        "quantity": 70.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "passata",
+        "quantity": 600.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 100.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parmesan",
+        "quantity": 40.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Sitno iseckaj povrće i dinstaj na ulju 8 minuta.",
+        "en": "Finely chop the vegetables and soften in oil for 8 minutes.",
+        "uses": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj junetinu i usitni varjačom. Kad porumeni, dodaj mleko, paradajz, so i biber. Krčkaj 40 minuta, do najmanje 71 °C.",
+        "en": "Add beef and break it up. Once browned, add milk, passata, salt and pepper. Simmer 40 minutes, reaching at least 71 °C.",
+        "uses": [
+          1,
+          5,
+          7,
+          9,
+          10
+        ],
+        "timer": 40
+      },
+      {
+        "sr": "Skuvaj testeninu prema pakovanju, ocedi, pomešaj sa sosom i narendaj parmezan.",
+        "en": "Cook pasta according to the package, drain, toss with sauce and grate Parmesan over it.",
+        "uses": [
+          0,
+          8
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/bolognese.jpg"
+  },
+  {
+    "id": "lentil-soup",
+    "sr": "Čorba od crvenog sočiva",
+    "en": "Red lentil soup",
+    "descSr": "Gusta čorba sa limunom i kimom.",
+    "descEn": "A thick lentil soup finished with lemon.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "mediterranean",
+    "prep": 10,
+    "cook": 24,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "lentils",
+        "quantity": 230.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "water",
+        "quantity": 1050.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Na ulju omekšaj seckani luk i šargarepu, pa umešaj beli luk i kumin.",
+        "en": "Soften chopped onion and carrots in oil, then stir in garlic and cumin.",
+        "uses": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj oprano sočivo, vodu i so. Kuvaj 20 minuta dok se sočivo ne raspadne.",
+        "en": "Add rinsed lentils, water and salt. Simmer 20 minutes until the lentils soften and break down.",
+        "uses": [
+          0,
+          5,
+          8
+        ],
+        "timer": 20
+      },
+      {
+        "sr": "Izgnječi deo čorbe i završi sokom od limuna.",
+        "en": "Mash some of the soup and finish with lemon juice.",
+        "uses": [
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/lentil-soup.jpg"
+  },
+  {
+    "id": "potato-moussaka",
+    "sr": "Musaka od krompira",
+    "en": "Serbian potato moussaka",
+    "descSr": "Slojevi tankog krompira, junetine i preliva od jaja.",
+    "descEn": "Layers of potatoes and beef with baked egg topping.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 20,
+    "cook": 50,
+    "difficulty": "medium",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "pan"
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "potato",
+        "quantity": 850.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "beef",
+        "quantity": 500.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 170.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 3.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 250.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 190 °C. Krompir oljušti i iseci na kriške od oko 4 mm.",
+        "en": "Heat oven to 190 °C. Peel potatoes and slice about 4 mm thick.",
+        "uses": [
+          0
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Izdinstaj luk, dodaj junetinu i začine, pa prži dok meso ne porumeni. Složi naizmenična dva sloja krompira i mesa u nauljenoj posudi.",
+        "en": "Soften onion, add beef and seasonings and brown. Layer the potatoes and beef evenly in an oiled dish.",
+        "uses": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti jaja i mleko, prelij i peci 40–45 minuta dok krompir ne omekša i sredina dostigne 74 °C.",
+        "en": "Beat eggs and milk, pour over, and bake 40–45 minutes until potatoes are tender and the center reaches 74 °C.",
+        "uses": [
+          3,
+          4
+        ],
+        "timer": 45
+      }
+    ],
+    "photo": "assets/photos/potato-moussaka.jpg"
+  },
+  {
+    "id": "pepper-rice",
+    "sr": "Punjene paprike",
+    "en": "Beef and rice stuffed peppers",
+    "descSr": "Paprike punjene pirinčem i začinjenom junetinom.",
+    "descEn": "Bell peppers filled with rice and seasoned beef.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 22,
+    "cook": 50,
+    "difficulty": "medium",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "pan"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "bell",
+        "quantity": 760.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "beef",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "rice",
+        "quantity": 125.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "passata",
+        "quantity": 500.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Skuvaj pirinač 10 minuta i ocedi. Prepolovi paprike, ukloni semenke i zagrej rernu na 190 °C.",
+        "en": "Parboil rice 10 minutes and drain. Halve and seed peppers and heat oven to 190 °C.",
+        "uses": [
+          0,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na ulju omekšaj luk, umešaj beli luk i junetinu, začini i prži dok ne porumeni. Dodaj pirinač i napuni paprike.",
+        "en": "Soften onion in oil, then add garlic, beef and seasonings and brown. Mix with rice and fill the peppers.",
+        "uses": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Nalij paradajz oko paprika i poklopljeno peci oko 40 minuta do 74 °C u sredini nadeva.",
+        "en": "Pour passata around the peppers and bake covered about 40 minutes, until filling reaches 74 °C.",
+        "uses": [
+          5
+        ],
+        "timer": 40
+      }
+    ],
+    "photo": "assets/photos/pepper-rice.jpg"
+  },
+  {
+    "id": "goulash",
+    "sr": "Juneći gulaš",
+    "en": "Beef goulash",
+    "descSr": "Meka junetina u gustom sosu od luka i paprike.",
+    "descEn": "Tender beef in a thick sauce of onion and paprika.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 20,
+    "cook": 105,
+    "difficulty": "medium",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "stewbeef",
+        "quantity": 720.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 350.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "passata",
+        "quantity": 200.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 550.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 30.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "bay",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zapeci junetinu u turama na ulju. Izvadi meso, pa omekšaj seckani luk u istoj posudi.",
+        "en": "Brown beef in batches in oil. Remove the beef and soften chopped onion in the same pot.",
+        "uses": [
+          0,
+          1,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj beli luk i papriku, nalij paradajz i vodu, pa vrati meso. Dodaj lovor, so i biber i krčkaj poklopljeno 90 minuta.",
+        "en": "Add garlic, paprika, passata and water, then return beef. Add bay, salt and pepper and simmer covered for 90 minutes.",
+        "uses": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "timer": 90
+      },
+      {
+        "sr": "Kad meso omekša, izvadi lovor i otklopi šerpu da se sos zgusne.",
+        "en": "When beef is tender, remove bay and simmer uncovered to thicken the sauce.",
+        "uses": [],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/goulash.jpg"
+  },
+  {
+    "id": "chickpea-curry",
+    "sr": "Kari od leblebija",
+    "en": "Chickpea coconut curry",
+    "descSr": "Leblebije i spanać u blagom kokosovom sosu.",
+    "descEn": "Chickpeas and spinach in a mild coconut sauce.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "indian",
+    "prep": 10,
+    "cook": 24,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "mustard"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "coconut",
+        "quantity": 400.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "spinach",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "curry",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lime",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Omekšaj luk na ulju, pa kratko proprži beli luk i kari.",
+        "en": "Soften onion in oil, then briefly fry garlic and curry powder.",
+        "uses": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj leblebije, kokosovo mleko, paradajz i so. Krčkaj oko 18 minuta.",
+        "en": "Add chickpeas, coconut milk, tomatoes and salt. Simmer about 18 minutes.",
+        "uses": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "timer": 18
+      },
+      {
+        "sr": "Umešaj spanać dok ne uvene i dodaj sok limete.",
+        "en": "Stir in spinach until wilted and finish with lime juice.",
+        "uses": [
+          3,
+          9
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/chickpea-curry.jpg"
+  },
+  {
+    "id": "mushroom-risotto",
+    "sr": "Rižoto sa pečurkama",
+    "en": "Mushroom risotto",
+    "descSr": "Kremast rižoto sa zapečenim šampinjonima.",
+    "descEn": "Creamy risotto with browned mushrooms.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "italian",
+    "prep": 12,
+    "cook": 28,
+    "difficulty": "medium",
+    "vegetarian": true,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "pot"
+    ],
+    "allergens": [
+      "celery",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "risotto",
+        "quantity": 320.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "mushroom",
+        "quantity": 420.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "broth",
+        "quantity": 1050.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 45.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "vegetarianhard",
+        "quantity": 55.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 15.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej bujon u posebnoj šerpi. Na ulju zapeci šampinjone i odloži ih.",
+        "en": "Warm stock in a separate pot. Brown mushrooms in oil and set aside.",
+        "uses": [
+          1,
+          3,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na polovini maslaca omekšaj luk. Proprži pirinač minut, dodaj topao bujon kutlaču po kutlaču i mešaj oko 19 minuta.",
+        "en": "Soften onion in half the butter. Toast rice for a minute, then add warm stock a ladle at a time, stirring about 19 minutes.",
+        "uses": [
+          0,
+          2,
+          4
+        ],
+        "timer": 19
+      },
+      {
+        "sr": "Vrati pečurke, skloni s vatre i umešaj preostali maslac, parmezan i biber.",
+        "en": "Return mushrooms, take off heat and stir in the remaining butter, vegetarian hard cheese and pepper.",
+        "uses": [
+          5,
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/mushroom-risotto.jpg"
+  },
+  {
+    "id": "minestrone",
+    "sr": "Minestrone",
+    "en": "Minestrone soup",
+    "descSr": "Povrtna supa sa pasuljem i sitnom testeninom.",
+    "descEn": "Vegetable soup with beans and small pasta.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "italian",
+    "prep": 15,
+    "cook": 27,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "celery",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "celery",
+        "quantity": 80.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "zucchini",
+        "quantity": 230.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "beans",
+        "quantity": 330.0,
+        "unit": "g",
+        "alternatives": [
+          "blackbeans"
+        ]
+      },
+      {
+        "ingredient": "pasta",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "broth",
+        "quantity": 950.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseckaj luk, šargarepu i celer i dinstaj na ulju 7 minuta.",
+        "en": "Chop onion, carrot and celery and sauté in oil for 7 minutes.",
+        "uses": [
+          0,
+          1,
+          2,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj tikvice, paradajz, oceđen pasulj i bujon. Krčkaj 10 minuta.",
+        "en": "Add zucchini, tomatoes, drained beans and stock. Simmer 10 minutes.",
+        "uses": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "timer": 10
+      },
+      {
+        "sr": "Dodaj sitnu testeninu i kuvaj do vremena na pakovanju. Dodaj bosiljak i posluži.",
+        "en": "Add small pasta and simmer for the package time. Add basil and serve.",
+        "uses": [
+          6,
+          9
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/minestrone.jpg"
+  },
+  {
+    "id": "salmon-bake",
+    "sr": "Losos sa krompirom i brokolijem",
+    "en": "Sheet-pan salmon and vegetables",
+    "descSr": "Pečeni losos sa krompirom, brokolijem i limunom.",
+    "descEn": "Roasted salmon with potatoes, broccoli and lemon.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "mediterranean",
+    "prep": 12,
+    "cook": 30,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "salmon",
+        "quantity": 600.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "potato",
+        "quantity": 550.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "broccoli",
+        "quantity": 350.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 30.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "dill",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 220 °C. Iseci krompir na tanke kriške, začini delom ulja i soli i peci 17 minuta.",
+        "en": "Heat oven to 220 °C. Slice potatoes thinly, toss with some oil and salt and roast 17 minutes.",
+        "uses": [
+          1,
+          4,
+          6
+        ],
+        "timer": 17
+      },
+      {
+        "sr": "Dodaj brokoli i filete lososa, preostalo ulje, limun i biber. Peci još 10–13 minuta do 63 °C u lososu.",
+        "en": "Add broccoli, salmon, remaining oil, lemon and pepper. Roast 10–13 minutes more, until salmon reaches 63 °C.",
+        "uses": [
+          0,
+          2,
+          3,
+          7
+        ],
+        "timer": 12
+      },
+      {
+        "sr": "Dodaj mirođiju pred serviranje.",
+        "en": "Finish with dill just before serving.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/salmon-bake.jpg"
+  },
+  {
+    "id": "chicken-soup",
+    "sr": "Pileća supa sa rezancima",
+    "en": "Chicken noodle soup",
+    "descSr": "Bistra supa sa povrćem, piletinom i rezancima.",
+    "descEn": "A clear soup with vegetables, chicken and noodles.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "international",
+    "prep": 14,
+    "cook": 36,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "celery",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "chicken",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": [
+          "thigh"
+        ]
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "celery",
+        "quantity": 90.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "pasta",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 1450.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bay",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Stavi piletinu, isečeno povrće, vodu, lovor i so u lonac. Krčkaj oko 25 minuta do 74 °C u piletini.",
+        "en": "Place chicken, chopped vegetables, water, bay and salt in a pot. Simmer about 25 minutes until chicken reaches 74 °C.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "timer": 25
+      },
+      {
+        "sr": "Izvadi lovor i piletinu. Dodaj rezance i kuvaj prema pakovanju. Iscepkaj piletinu i vrati je u supu.",
+        "en": "Remove bay and chicken. Cook noodles as directed on the package. Shred chicken and return it to the soup.",
+        "uses": [
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj peršun i posluži vruće.",
+        "en": "Stir in parsley and serve hot.",
+        "uses": [
+          8
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/chicken-soup.jpg"
+  },
+  {
+    "id": "ratatouille",
+    "sr": "Ratatuj",
+    "en": "Ratatouille",
+    "descSr": "Dinstano letnje povrće sa svežim bosiljkom.",
+    "descEn": "Stewed summer vegetables finished with fresh basil.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "french",
+    "prep": 18,
+    "cook": 28,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "eggplant",
+        "quantity": 360.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "zucchini",
+        "quantity": 320.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 240.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 35.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 15.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci patlidžan, tikvice i papriku na kocke. Zapeci ih odvojeno u malo ulja.",
+        "en": "Dice eggplant, zucchini and pepper. Brown them separately in a little oil.",
+        "uses": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Omekšaj luk i beli luk, dodaj paradajz, povrće i so i krčkaj 18 minuta.",
+        "en": "Soften onion and garlic, add tomatoes, browned vegetables and salt and simmer 18 minutes.",
+        "uses": [
+          3,
+          4,
+          5,
+          8
+        ],
+        "timer": 18
+      },
+      {
+        "sr": "Umešaj iscepkani bosiljak i posluži.",
+        "en": "Tear in basil and serve.",
+        "uses": [
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/ratatouille.jpg"
+  },
+  {
+    "id": "tofu-rice",
+    "sr": "Tofu i povrće sa pirinčem",
+    "en": "Tofu and vegetable rice bowl",
+    "descSr": "Hrskavi tofu, povrće i đumbir preko pirinča.",
+    "descEn": "Crisp tofu and ginger vegetables over rice.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "asian",
+    "prep": 14,
+    "cook": 22,
+    "difficulty": "medium",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tofu",
+        "quantity": 420.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "rice",
+        "quantity": 250.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "broccoli",
+        "quantity": 280.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 140.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "ginger",
+        "quantity": 15.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "soy",
+        "quantity": 45.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "water",
+        "quantity": 500.0,
+        "unit": "ml",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Isperi pirinač i skuvaj ga u vodi prema pakovanju. Ostavi poklopljeno do serviranja.",
+        "en": "Rinse rice and cook in water according to the package. Keep covered until serving.",
+        "uses": [
+          1,
+          9
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pros uši tofu, iseci na kocke i zapeci u ulju sa svih strana.",
+        "en": "Pat tofu dry, dice it and brown on all sides in oil.",
+        "uses": [
+          0,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Prži isečeno povrće nekoliko minuta na jakoj vatri. Dodaj đumbir, beli luk, tofu i soja sos, pa posluži preko pirinča.",
+        "en": "Stir-fry sliced vegetables for a few minutes. Add ginger, garlic, tofu and soy sauce and serve over rice.",
+        "uses": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/tofu-rice.jpg"
+  },
+  {
+    "id": "trout",
+    "sr": "Pastrmka sa limunom",
+    "en": "Lemon and parsley trout",
+    "descSr": "Pečena pastrmka sa limunom i belim lukom.",
+    "descEn": "Roasted trout with lemon and garlic.",
+    "servings": 4,
+    "slot": "lunch",
+    "cuisine": "serbian",
+    "prep": 10,
+    "cook": 18,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "trout",
+        "quantity": 640.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 24.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 20.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "potato",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci krompir na kocke i kuvaj do mekoće. Ocedi i poklopi.",
+        "en": "Cube potatoes, boil until tender, drain and cover.",
+        "uses": [
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej rernu na 205 °C. Premaži filete uljem, limunom, seckanim belim lukom i solju. Peci 12–16 minuta do 63 °C.",
+        "en": "Heat oven to 205 °C. Dress fillets with oil, lemon, chopped garlic and salt. Bake 12–16 minutes to 63 °C.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        "timer": 15
+      },
+      {
+        "sr": "Pospi peršun preko ribe i krompira i posluži.",
+        "en": "Scatter parsley over the fish and potatoes and serve.",
+        "uses": [
+          4
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/trout.jpg"
+  },
+  {
+    "id": "margherita",
+    "sr": "Domaća pica margarita",
+    "en": "Homemade margherita pizza",
+    "descSr": "Tanka pica sa paradajzom, mocarelom i bosiljkom.",
+    "descEn": "Thin pizza with tomato, mozzarella and basil.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "italian",
+    "prep": 25,
+    "cook": 15,
+    "difficulty": "medium",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "flour",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yeast",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 260.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 18.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "passata",
+        "quantity": 210.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "mozzarella",
+        "quantity": 250.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Umesi brašno, kvasac, vodu, so i polovinu ulja u glatko testo. Pokrij i ostavi oko sat vremena da naraste.",
+        "en": "Knead flour, yeast, water, salt and half the oil into a smooth dough. Cover and rise about an hour.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej rernu i pleh na 240 °C. Razvuci dve pice, premaži paradajzom i ravnomerno dodaj oceđenu mocarelu.",
+        "en": "Heat oven and a tray to 240 °C. Stretch two pizzas, spread with passata and scatter drained mozzarella.",
+        "uses": [
+          5,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci po jednu picu 10–12 minuta dok ivice ne porumene. Dodaj bosiljak i preostalo ulje.",
+        "en": "Bake each pizza 10–12 minutes until the edges brown. Finish with basil and remaining oil.",
+        "uses": [
+          7
+        ],
+        "timer": 12
+      }
+    ],
+    "rest": 60,
+    "photo": "assets/photos/margherita.jpg"
+  },
+  {
+    "id": "burritos",
+    "sr": "Burito sa pasuljem i pirinčem",
+    "en": "Bean and rice burritos",
+    "descSr": "Tople tortilje punjene pasuljem, pirinčem i sirom.",
+    "descEn": "Warm tortillas filled with beans, rice and cheese.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mexican",
+    "prep": 14,
+    "cook": 20,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tortilla",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "blackbeans",
+        "quantity": 440.0,
+        "unit": "g",
+        "alternatives": [
+          "beans"
+        ]
+      },
+      {
+        "ingredient": "rice",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 320.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cheddar",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 16.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "lime",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Isperi pirinač i skuvaj ga u vodi prema pakovanju.",
+        "en": "Rinse rice and cook it in water according to the package.",
+        "uses": [
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na ulju omekšaj luk, dodaj oceđen pasulj, kumin i so. Dodaj seckani paradajz i sok limete.",
+        "en": "Soften onion in oil, add drained beans, cumin and salt, then fold in chopped tomato and lime juice.",
+        "uses": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej tortilje, napuni pirinčem, pasuljem i rendanim sirom. Podvij krajeve, urolaj i kratko zapeci spoj.",
+        "en": "Warm tortillas, fill with rice, beans and grated cheese. Fold ends in, roll up and briefly toast seam down.",
+        "uses": [
+          0,
+          4
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/burritos.jpg"
+  },
+  {
+    "id": "gyros",
+    "sr": "Pileći giros",
+    "en": "Chicken gyros with tzatziki",
+    "descSr": "Začinjena piletina u piti sa krastavcem i jogurtom.",
+    "descEn": "Seasoned chicken in pita with cucumber yogurt sauce.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "greek",
+    "prep": 17,
+    "cook": 16,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "thigh",
+        "quantity": 620.0,
+        "unit": "g",
+        "alternatives": [
+          "chicken"
+        ]
+      },
+      {
+        "ingredient": "pita",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "greek",
+        "quantity": 220.0,
+        "unit": "g",
+        "alternatives": [
+          "yogurt"
+        ]
+      },
+      {
+        "ingredient": "cucumber",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oregano",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "redonion",
+        "quantity": 75.0,
+        "unit": "g",
+        "alternatives": [
+          "onion"
+        ]
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci piletinu na trake i pomešaj sa polovinom limuna, origanom, uljem i solju. Prži na vrelom tiganju do 74 °C.",
+        "en": "Slice chicken and toss with half the lemon, oregano, oil and salt. Cook in a hot skillet to 74 °C.",
+        "uses": [
+          0,
+          5,
+          6,
+          7,
+          10
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Narendaj krastavac i iscedi ga. Pomešaj s jogurtom, belim lukom i preostalim limunom.",
+        "en": "Grate and squeeze cucumber. Mix with yogurt, garlic and the remaining lemon.",
+        "uses": [
+          2,
+          3,
+          4
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej lepinje i napuni piletinom, sosom, tankim crvenim lukom i paradajzom.",
+        "en": "Warm pitas and fill with chicken, sauce, sliced red onion and tomatoes.",
+        "uses": [
+          1,
+          8,
+          9
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/gyros.jpg"
+  },
+  {
+    "id": "wraps",
+    "sr": "Tortilje sa piletinom",
+    "en": "Chicken and salad wraps",
+    "descSr": "Hrskava salata i piletina u mekoj tortilji.",
+    "descEn": "Crisp salad and chicken in soft tortillas.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tortilla",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "chicken",
+        "quantity": 480.0,
+        "unit": "g",
+        "alternatives": [
+          "thigh"
+        ]
+      },
+      {
+        "ingredient": "lettuce",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 16.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci piletinu, pomešaj sa uljem, paprikom i solju i prži u tiganju dok ne dostigne 74 °C.",
+        "en": "Slice chicken, toss with oil, paprika and salt and pan-cook to 74 °C.",
+        "uses": [
+          1,
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Operi i nareži salatu, narendaj šargarepu i pomešaj jogurt sa limunovim sokom.",
+        "en": "Wash and shred lettuce, grate carrot and mix yogurt with lemon juice.",
+        "uses": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej tortilje i urolaj ih sa piletinom, povrćem i prelivom.",
+        "en": "Warm tortillas and roll them around chicken, vegetables and dressing.",
+        "uses": [
+          0
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/wraps.jpg"
+  },
+  {
+    "id": "greek-salad",
+    "sr": "Grčka salata",
+    "en": "Greek salad",
+    "descSr": "Paradajz, krastavac, masline i beli sir.",
+    "descEn": "Tomatoes, cucumber, olives and feta.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "greek",
+    "prep": 15,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "bowl"
+    ],
+    "allergens": [
+      "milk",
+      "sulfites"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tomato",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cucumber",
+        "quantity": 350.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "redonion",
+        "quantity": 90.0,
+        "unit": "g",
+        "alternatives": [
+          "onion"
+        ]
+      },
+      {
+        "ingredient": "feta",
+        "quantity": 200.0,
+        "unit": "g",
+        "alternatives": [
+          "freshcheese"
+        ]
+      },
+      {
+        "ingredient": "olives",
+        "quantity": 85.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 35.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "vinegar",
+        "quantity": 15.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oregano",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci paradajz i krastavac na krupne komade, a luk na tanke kolutove.",
+        "en": "Cut tomatoes and cucumber into chunks and onion into thin rings.",
+        "uses": [
+          0,
+          1,
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj masline, ulje, sirće i origano i lagano promešaj.",
+        "en": "Add olives, oil, vinegar and oregano and toss gently.",
+        "uses": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Stavi kocke sira preko salate i odmah posluži.",
+        "en": "Top with pieces of feta and serve immediately.",
+        "uses": [
+          3
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/greek-salad.jpg"
+  },
+  {
+    "id": "caprese",
+    "sr": "Kapreze salata",
+    "en": "Caprese salad",
+    "descSr": "Zreli paradajz i mocarela sa svežim bosiljkom.",
+    "descEn": "Ripe tomatoes and mozzarella with fresh basil.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "italian",
+    "prep": 12,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "board"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tomato",
+        "quantity": 520.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "mozzarella",
+        "quantity": 300.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 22.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 30.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci paradajz i oceđenu mocarelu na jednake kriške.",
+        "en": "Slice tomatoes and drained mozzarella into even slices.",
+        "uses": [
+          0,
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Složi naizmenične kriške i umetni listove bosiljka.",
+        "en": "Alternate the slices on a platter and tuck in basil leaves.",
+        "uses": [
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Prelij uljem i začini solju i biberom neposredno pre serviranja.",
+        "en": "Drizzle with oil and season with salt and pepper just before serving.",
+        "uses": [
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/caprese.jpg"
+  },
+  {
+    "id": "tomato-soup",
+    "sr": "Krem čorba od paradajza",
+    "en": "Creamy tomato soup",
+    "descSr": "Glatka čorba od paradajza i bosiljka.",
+    "descEn": "A smooth tomato and basil soup.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 10,
+    "cook": 25,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "blender"
+    ],
+    "allergens": [
+      "celery",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 800.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 120.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "broth",
+        "quantity": 450.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cream",
+        "quantity": 100.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Omekšaj iseckan luk na ulju, dodaj beli luk i mešaj 30 sekundi.",
+        "en": "Soften chopped onion in oil, add garlic and stir 30 seconds.",
+        "uses": [
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj paradajz, bujon i so i krčkaj 20 minuta.",
+        "en": "Add tomatoes, stock and salt and simmer 20 minutes.",
+        "uses": [
+          0,
+          4,
+          7
+        ],
+        "timer": 20
+      },
+      {
+        "sr": "Skloni sa vatre i štapnim mikserom usitni čorbu. Umešaj pavlaku i bosiljak, kratko zagrej.",
+        "en": "Remove from heat and blend with a stick blender. Add cream and basil and warm briefly.",
+        "uses": [
+          5,
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/tomato-soup.jpg"
+  },
+  {
+    "id": "quesadilla",
+    "sr": "Kesadilja sa sirom i povrćem",
+    "en": "Cheese and pepper quesadillas",
+    "descSr": "Zapečene tortilje sa topljenim sirom i paprikom.",
+    "descEn": "Toasted tortillas with melted cheese and peppers.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mexican",
+    "prep": 10,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tortilla",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cheddar",
+        "quantity": 220.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 250.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "corn",
+        "quantity": 140.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Izdinstaj tanko sečenu papriku i luk na polovini ulja. Dodaj kukuruz i kumin.",
+        "en": "Fry thinly sliced peppers and onion in half the oil. Add corn and cumin.",
+        "uses": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Rasporedi rendani sir i povrće na jednu polovinu svake tortilje i preklopi.",
+        "en": "Put grated cheese and vegetables on half of each tortilla and fold.",
+        "uses": [
+          0,
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Premaži tiganj preostalim uljem i peci 2–3 minuta po strani dok se sir ne istopi.",
+        "en": "Brush the pan with remaining oil and cook 2–3 minutes per side until the cheese melts.",
+        "uses": [],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/quesadilla.jpg"
+  },
+  {
+    "id": "tuna-sandwich",
+    "sr": "Sendvič sa tunjevinom",
+    "en": "Tuna salad sandwiches",
+    "descSr": "Kućni sendvič sa tunjevinom, jogurtom i krastavcem.",
+    "descEn": "A homemade tuna sandwich with yogurt and cucumber.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "bowl",
+      "board"
+    ],
+    "allergens": [
+      "fish",
+      "gluten",
+      "milk",
+      "mustard"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "tuna",
+        "quantity": 300.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "mustard",
+        "quantity": 15.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cucumber",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lettuce",
+        "quantity": 80.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Ocedi tunjevinu i pomešaj sa jogurtom, senfom, malo limunovog soka i biberom.",
+        "en": "Drain tuna and mix with yogurt, mustard, a little lemon juice and pepper.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Tanko iseci krastavac i osuši oprane listove salate.",
+        "en": "Thinly slice cucumber and dry the washed lettuce.",
+        "uses": [
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Podeli nadev na četiri sendviča, dodaj krastavac i salatu i posluži.",
+        "en": "Divide filling among four sandwiches, add cucumber and lettuce and serve.",
+        "uses": [
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/tuna-sandwich.jpg"
+  },
+  {
+    "id": "toastie",
+    "sr": "Topli sendviči sa sirom",
+    "en": "Grilled cheese sandwiches",
+    "descSr": "Hrskavi sendviči sa rastopljenim sirom.",
+    "descEn": "Crisp toasted sandwiches with melted cheese.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 6,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "mustard"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "cheddar",
+        "quantity": 240.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 30.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "mustard",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Namaži unutrašnje strane hleba senfom i ravnomerno dodaj tanko sečeni sir.",
+        "en": "Spread mustard inside the bread and evenly layer thin slices of cheese.",
+        "uses": [
+          0,
+          1,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Spolja tanko premaži kriške omekšalim maslacem.",
+        "en": "Lightly spread softened butter on the outer sides.",
+        "uses": [
+          2
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci na umerenoj vatri po 3–4 minuta sa svake strane, dok se sir ne otopi. Preseci i posluži.",
+        "en": "Cook over medium heat 3–4 minutes per side until the cheese melts. Cut and serve.",
+        "uses": [],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/toastie.jpg"
+  },
+  {
+    "id": "tabbouleh",
+    "sr": "Tabule sa bulgurom",
+    "en": "Bulgur tabbouleh",
+    "descSr": "Sveža salata od peršuna, limuna i bulgura.",
+    "descEn": "Fresh parsley, lemon and bulgur salad.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mediterranean",
+    "prep": 18,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "bulgur",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 360.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 110.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 350.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cucumber",
+        "quantity": 210.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "redonion",
+        "quantity": 65.0,
+        "unit": "g",
+        "alternatives": [
+          "onion"
+        ]
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 32.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Skuvaj bulgur prema pakovanju, rastresi viljuškom i raširi da se ohladi.",
+        "en": "Cook bulgur according to the package, fluff with a fork and spread out to cool.",
+        "uses": [
+          0,
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Sitno iseckaj peršun, paradajz, krastavac i crveni luk.",
+        "en": "Finely chop parsley, tomatoes, cucumber and red onion.",
+        "uses": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pomešaj sve sa limunovim sokom, maslinovim uljem i solju. Posluži rashlađeno.",
+        "en": "Toss everything with lemon juice, olive oil and salt. Serve chilled.",
+        "uses": [
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/tabbouleh.jpg"
+  },
+  {
+    "id": "frittata",
+    "sr": "Fritata sa tikvicama",
+    "en": "Zucchini frittata",
+    "descSr": "Zapečena jaja sa tikvicama i belim sirom.",
+    "descEn": "A baked egg dish with zucchini and feta.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "italian",
+    "prep": 12,
+    "cook": 19,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "oven",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "zucchini",
+        "quantity": 360.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 100.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "feta",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "freshcheese"
+        ]
+      },
+      {
+        "ingredient": "milk",
+        "quantity": 65.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 190 °C. U tiganju pogodnom za rernu proprži tanak luk i tikvice na ulju.",
+        "en": "Heat oven to 190 °C. Sauté thinly sliced onion and zucchini in oil in an oven-safe pan.",
+        "uses": [
+          1,
+          2,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti jaja, mleko, so i biber. Nalij u tiganj i pospi izmrvljenim sirom.",
+        "en": "Whisk eggs, milk, salt and pepper. Pour into the pan and scatter crumbled feta on top.",
+        "uses": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci oko 14 minuta, dok se sredina ne stegne i dostigne 74 °C. Odmori pre sečenja.",
+        "en": "Bake about 14 minutes until the center sets and reaches 74 °C. Rest briefly before slicing.",
+        "uses": [],
+        "timer": 14
+      }
+    ],
+    "photo": "assets/photos/frittata.jpg"
+  },
+  {
+    "id": "rice-peas",
+    "sr": "Pirinač sa jajima i graškom",
+    "en": "Egg and pea fried rice",
+    "descSr": "Zapečen pirinač sa jajima, graškom i šargarepom.",
+    "descEn": "Fried rice with eggs, peas and carrots.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "asian",
+    "prep": 10,
+    "cook": 23,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "pot"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "soy"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "rice",
+        "quantity": 260.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 520.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "peas",
+        "quantity": 190.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 140.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "soy",
+        "quantity": 35.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sunflower",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "oil"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Skuvaj pirinač i raširi ga po plehu na nekoliko minuta da se prosuši.",
+        "en": "Cook rice and spread it on a tray for a few minutes to steam dry.",
+        "uses": [
+          0,
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na delu ulja isprži umućena jaja dok se ne stegnu, pa ih prebaci na tanjir.",
+        "en": "Scramble the beaten eggs in some oil until set, then transfer to a plate.",
+        "uses": [
+          2,
+          6
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na preostalom ulju proprži sitnu šargarepu, grašak i beli luk. Dodaj pirinač, soja sos i jaja i promešaj dok sve ne bude vruće.",
+        "en": "Stir-fry diced carrot, peas and garlic in remaining oil. Add rice, soy sauce and eggs and toss until hot.",
+        "uses": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/rice-peas.jpg"
+  },
+  {
+    "id": "pasta-tomato",
+    "sr": "Testenina sa paradajzom i bosiljkom",
+    "en": "Tomato basil pasta",
+    "descSr": "Jednostavna testenina sa sosom od paradajza.",
+    "descEn": "Simple pasta in a bright tomato sauce.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "italian",
+    "prep": 8,
+    "cook": 15,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "pan"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "pasta",
+        "quantity": 360.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 16.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "vegetarianhard",
+        "quantity": 45.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Skuvaj testeninu u slanoj vodi do vremena na pakovanju. Sačuvaj malo vode od kuvanja.",
+        "en": "Cook pasta in salted water according to the package. Save a splash of cooking water.",
+        "uses": [
+          0,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Na ulju kratko zagrej seckani beli luk, dodaj paradajz i krčkaj 12 minuta.",
+        "en": "Gently fry chopped garlic in oil, add tomatoes and simmer 12 minutes.",
+        "uses": [
+          1,
+          2,
+          3
+        ],
+        "timer": 12
+      },
+      {
+        "sr": "Pomešaj testeninu sa sosom i malo vode od kuvanja, dodaj bosiljak i rendani vegetarijanski tvrdi sir.",
+        "en": "Toss the pasta with sauce and a little cooking water, then add basil and grated vegetarian hard cheese.",
+        "uses": [
+          4,
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/pasta-tomato.jpg"
+  },
+  {
+    "id": "bean-chili",
+    "sr": "Čili od crnog pasulja",
+    "en": "Black bean chili",
+    "descSr": "Gust čili sa pasuljem, kukuruzom i paprikom.",
+    "descEn": "A thick bean chili with corn and sweet pepper.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mexican",
+    "prep": 13,
+    "cook": 27,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "blackbeans",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": [
+          "beans"
+        ]
+      },
+      {
+        "ingredient": "cannedtomato",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "corn",
+        "quantity": 180.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 220.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 22.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lime",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Omekšaj crni luk i papriku na ulju. Dodaj beli luk, kumin i alevu papriku.",
+        "en": "Soften onion and bell pepper in oil. Add garlic, cumin and sweet paprika.",
+        "uses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj oceđen pasulj, paradajz, kukuruz i so i krčkaj 20 minuta.",
+        "en": "Add drained beans, tomatoes, corn and salt and simmer 20 minutes.",
+        "uses": [
+          0,
+          1,
+          2,
+          9
+        ],
+        "timer": 20
+      },
+      {
+        "sr": "Izgnječi deo pasulja i dodaj sok limete pred serviranje.",
+        "en": "Mash some of the beans and finish with lime juice.",
+        "uses": [
+          10
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/bean-chili.jpg"
+  },
+  {
+    "id": "mezze",
+    "sr": "Humus i pečeno povrće",
+    "en": "Hummus and roasted vegetables",
+    "descSr": "Kremasti humus uz zapečene tikvice i papriku.",
+    "descEn": "Creamy hummus with roasted zucchini and peppers.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mediterranean",
+    "prep": 15,
+    "cook": 25,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "blender",
+      "oven",
+      "tray"
+    ],
+    "allergens": [
+      "gluten",
+      "sesame"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas",
+        "quantity": 450.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "tahini",
+        "quantity": 55.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 10.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 35.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "water",
+        "quantity": 65.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "zucchini",
+        "quantity": 350.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 280.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pita",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci tikvice i papriku, dodaj polovinu ulja i soli i peci na 220 °C oko 25 minuta.",
+        "en": "Cut zucchini and peppers, toss with half the oil and salt and roast at 220 °C for about 25 minutes.",
+        "uses": [
+          6,
+          7
+        ],
+        "timer": 25
+      },
+      {
+        "sr": "Izmiksaj leblebije, tahini, limun, beli luk, preostalo ulje i so, dolivajući vodu do glatke teksture.",
+        "en": "Blend chickpeas, tahini, lemon, garlic and remaining oil and salt, adding water until smooth.",
+        "uses": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej lepinje i serviraj sa humusom i povrćem.",
+        "en": "Warm pitas and serve with hummus and the vegetables.",
+        "uses": [
+          8
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/mezze.jpg"
+  },
+  {
+    "id": "couscous",
+    "sr": "Kuskus sa pečenim povrćem",
+    "en": "Roasted vegetable couscous",
+    "descSr": "Kuskus sa pečenim tikvicama, paprikom i leblebijama.",
+    "descEn": "Fluffy couscous with roasted vegetables and chickpeas.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "mediterranean",
+    "prep": 14,
+    "cook": 24,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "celery",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "couscous",
+        "quantity": 260.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "broth",
+        "quantity": 315.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "zucchini",
+        "quantity": 290.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 210.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "chickpeas",
+        "quantity": 300.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 30.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 15.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Iseci povrće na komade, dodaj leblebije, ulje i so i peci na 220 °C oko 24 minuta.",
+        "en": "Cut the vegetables into pieces, add chickpeas, oil and salt and roast at 220 °C for about 24 minutes.",
+        "uses": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        "timer": 24
+      },
+      {
+        "sr": "Prelij kuskus vrućim bujonom, poklopi prema uputstvu i rastresi viljuškom.",
+        "en": "Pour hot stock over couscous, cover according to the package and fluff with a fork.",
+        "uses": [
+          0,
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pomešaj sa pečenim povrćem, limunovim sokom i seckanim peršunom.",
+        "en": "Toss with the roasted vegetables, lemon juice and chopped parsley.",
+        "uses": [
+          7,
+          8
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/couscous.jpg"
+  },
+  {
+    "id": "turkey-burgers",
+    "sr": "Ćureći burgeri",
+    "en": "Turkey burgers",
+    "descSr": "Domaći ćureći burgeri sa salatom i senfom.",
+    "descEn": "Homemade turkey burgers with lettuce and mustard.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 14,
+    "difficulty": "easy",
+    "vegetarian": false,
+    "budget": false,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pan",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "mustard"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "turkey",
+        "quantity": 550.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "breadcrumbs",
+        "quantity": 40.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pita",
+        "quantity": 4.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lettuce",
+        "quantity": 80.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 220.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "mustard",
+        "quantity": 30.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Pomešaj mlevenu ćuretinu, prezle, jaje, so i biber. Oblikuj četiri pljeskavice.",
+        "en": "Mix turkey, breadcrumbs, egg, salt and pepper. Shape four patties.",
+        "uses": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Peci na nauljenom tiganju oko 6 minuta po strani ili do 74 °C u sredini.",
+        "en": "Cook in an oiled skillet about 6 minutes per side, or until the center reaches 74 °C.",
+        "uses": [
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Zagrej lepinje, premaži senfom i napuni salatom, paradajzom i pljeskavicama.",
+        "en": "Warm the pitas, spread with mustard and fill with lettuce, tomatoes and patties.",
+        "uses": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/turkey-burgers.jpg"
+  },
+  {
+    "id": "potato-leek",
+    "sr": "Krompir čorba",
+    "en": "Creamy potato soup",
+    "descSr": "Blaga čorba od krompira sa pavlakom i peršunom.",
+    "descEn": "Mild potato soup with cream and parsley.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 28,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "blender"
+    ],
+    "allergens": [
+      "celery",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "potato",
+        "quantity": 720.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 150.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 9.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 25.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "broth",
+        "quantity": 950.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cream",
+        "quantity": 120.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "parsley",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 2.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Omekšaj luk i beli luk u maslacu bez tamnjenja.",
+        "en": "Soften onion and garlic in butter without browning.",
+        "uses": [
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj krompir u kockama i bujon, pa krčkaj dok se krompir lako ne raspada.",
+        "en": "Add diced potatoes and stock, then simmer until very tender.",
+        "uses": [
+          0,
+          4
+        ],
+        "timer": 24
+      },
+      {
+        "sr": "Usitni štapnim mikserom van ringle, umešaj pavlaku, peršun i biber i vrati na kratko da se zagreje.",
+        "en": "Blend off heat with a stick blender, add cream, parsley and pepper, then gently reheat.",
+        "uses": [
+          5,
+          6,
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/potato-leek.jpg"
+  },
+  {
+    "id": "stew-peas",
+    "sr": "Grašak sa šargarepom",
+    "en": "Serbian peas and carrot stew",
+    "descSr": "Grašak na kašiku sa krompirom i mirođijom.",
+    "descEn": "A homestyle pea stew with potato and dill.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "serbian",
+    "prep": 12,
+    "cook": 28,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "peas",
+        "quantity": 650.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 170.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "potato",
+        "quantity": 300.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "onion",
+        "quantity": 130.0,
+        "unit": "g",
+        "alternatives": [
+          "redonion"
+        ]
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 20.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 5.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "water",
+        "quantity": 650.0,
+        "unit": "ml",
+        "alternatives": []
+      },
+      {
+        "ingredient": "dill",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Na ulju omekšaj luk i šargarepu, pa kratko umešaj papriku.",
+        "en": "Soften onion and carrots in oil, then briefly stir in paprika.",
+        "uses": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Dodaj grašak, krompir, vodu i so. Krčkaj oko 23 minuta do mekog krompira.",
+        "en": "Add peas, potato, water and salt. Simmer about 23 minutes until the potato is tender.",
+        "uses": [
+          0,
+          2,
+          6,
+          8
+        ],
+        "timer": 23
+      },
+      {
+        "sr": "Izgnječi nekoliko komada krompira za gušću čorbu i dodaj mirođiju.",
+        "en": "Mash some of the potato to thicken the stew and add dill.",
+        "uses": [
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/stew-peas.jpg"
+  },
+  {
+    "id": "egg-salad",
+    "sr": "Salata od jaja",
+    "en": "Egg salad sandwiches",
+    "descSr": "Sendviči sa salatom od jaja, jogurta i senfa.",
+    "descEn": "Egg salad sandwiches with yogurt and mustard.",
+    "servings": 4,
+    "slot": "dinner",
+    "cuisine": "international",
+    "prep": 10,
+    "cook": 12,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "pot",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk",
+      "mustard"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "yogurt",
+        "quantity": 110.0,
+        "unit": "g",
+        "alternatives": [
+          "greek"
+        ]
+      },
+      {
+        "ingredient": "mustard",
+        "quantity": 18.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lettuce",
+        "quantity": 80.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "pepper",
+        "quantity": 1.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Kuvaj jaja 11 minuta u ključaloj vodi. Prebaci u hladnu vodu, oljušti i iseckaj.",
+        "en": "Boil eggs for 11 minutes. Transfer to cold water, peel and chop.",
+        "uses": [
+          0
+        ],
+        "timer": 11
+      },
+      {
+        "sr": "Pomešaj jaja sa jogurtom, senfom, malo limunovog soka, solju i biberom.",
+        "en": "Mix eggs with yogurt, mustard, a little lemon juice, salt and pepper.",
+        "uses": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Napuni sendviče listovima zelene salate i nadevom.",
+        "en": "Fill sandwiches with lettuce leaves and egg salad.",
+        "uses": [
+          4,
+          5
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/egg-salad.jpg"
+  },
+  {
+    "id": "bruschetta",
+    "sr": "Brusketi sa paradajzom",
+    "en": "Tomato bruschetta",
+    "descSr": "Tostirane kriške sa sočnim paradajzom i bosiljkom.",
+    "descEn": "Toasted bread with juicy tomatoes and basil.",
+    "servings": 4,
+    "slot": "snack",
+    "cuisine": "italian",
+    "prep": 11,
+    "cook": 6,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "bowl"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "bread",
+        "quantity": 8.0,
+        "unit": "pcs",
+        "alternatives": [
+          "wholebread"
+        ]
+      },
+      {
+        "ingredient": "tomato",
+        "quantity": 400.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "basil",
+        "quantity": 15.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 8.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 25.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Tostiraj hleb u rerni na 220 °C oko šest minuta, okreni na pola pečenja.",
+        "en": "Toast bread in the oven at 220 °C for about six minutes, turning once.",
+        "uses": [
+          0
+        ],
+        "timer": 6
+      },
+      {
+        "sr": "Iseci paradajz i pomešaj sa seckanim bosiljkom, uljem i solju.",
+        "en": "Dice tomatoes and toss with chopped basil, oil and salt.",
+        "uses": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Istrljaj topli tost presečenim belim lukom i dodaj paradajz neposredno pre jela.",
+        "en": "Rub warm toast with cut garlic and top with tomatoes just before serving.",
+        "uses": [
+          3
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/bruschetta.jpg"
+  },
+  {
+    "id": "fruit-salad",
+    "sr": "Voćna salata",
+    "en": "Fruit salad",
+    "descSr": "Sveže voće u laganom prelivu od limuna.",
+    "descEn": "Fresh fruit in a light lemon dressing.",
+    "servings": 4,
+    "slot": "snack",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "bowl"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "apple",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": [
+          "pear"
+        ]
+      },
+      {
+        "ingredient": "banana",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "orange",
+        "quantity": 2.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "berries",
+        "quantity": 160.0,
+        "unit": "g",
+        "alternatives": [
+          "strawberry"
+        ]
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "honey",
+        "quantity": 18.0,
+        "unit": "g",
+        "alternatives": [
+          "maple"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Operi voće, oljušti banane i pomorandže i iseci komade veličine zalogaja. Dodaj odmrznute bobice.",
+        "en": "Wash fruit, peel bananas and oranges and cut into bite-size pieces. Add thawed berries.",
+        "uses": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Umuti sok pola limuna i med u preliv.",
+        "en": "Whisk the juice of half a lemon and honey into a dressing.",
+        "uses": [
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Prelij i promešaj neposredno pre serviranja.",
+        "en": "Dress and toss just before serving.",
+        "uses": [],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/fruit-salad.jpg"
+  },
+  {
+    "id": "tzatziki",
+    "sr": "Caciki sa povrćem",
+    "en": "Tzatziki with vegetable sticks",
+    "descSr": "Osvežavajući jogurt sa krastavcem i mirođijom.",
+    "descEn": "Cool cucumber and dill yogurt dip.",
+    "servings": 4,
+    "slot": "snack",
+    "cuisine": "greek",
+    "prep": 14,
+    "cook": 0,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "bowl",
+      "grater"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "greek",
+        "quantity": 360.0,
+        "unit": "g",
+        "alternatives": [
+          "yogurt"
+        ]
+      },
+      {
+        "ingredient": "cucumber",
+        "quantity": 260.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "garlic",
+        "quantity": 7.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "dill",
+        "quantity": 12.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "lemon",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 12.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "carrot",
+        "quantity": 240.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "bell",
+        "quantity": 190.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Narendaj polovinu krastavca i dobro iscedi. Drugu polovinu sačuvaj za štapiće.",
+        "en": "Grate and squeeze half the cucumber. Use the other half for dipping sticks.",
+        "uses": [
+          1
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pomešaj jogurt, rendani krastavac, sitan beli luk, mirođiju, malo limuna, ulje i so.",
+        "en": "Mix yogurt, grated cucumber, minced garlic, dill, a little lemon, oil and salt.",
+        "uses": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Iseci šargarepu, papriku i preostali krastavac na štapiće i posluži uz dip.",
+        "en": "Cut carrots, pepper and remaining cucumber into sticks and serve with the dip.",
+        "uses": [
+          6,
+          7
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/tzatziki.jpg"
+  },
+  {
+    "id": "roast-chickpeas",
+    "sr": "Hrskave leblebije",
+    "en": "Crispy roasted chickpeas",
+    "descSr": "Pečene leblebije sa slatkom paprikom.",
+    "descEn": "Roasted chickpeas seasoned with sweet paprika.",
+    "servings": 4,
+    "slot": "snack",
+    "cuisine": "mediterranean",
+    "prep": 8,
+    "cook": 28,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas",
+        "quantity": 500.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "oil",
+        "quantity": 22.0,
+        "unit": "ml",
+        "alternatives": [
+          "sunflower"
+        ]
+      },
+      {
+        "ingredient": "paprika",
+        "quantity": 6.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cumin",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "salt",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 215 °C. Ocedi leblebije i osuši ih čistom krpom.",
+        "en": "Heat oven to 215 °C. Drain chickpeas and dry them on a clean towel.",
+        "uses": [
+          0
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Pomešaj sa uljem i solju i rasporedi u jednom sloju. Peci oko 25 minuta i protresi pleh na pola pečenja.",
+        "en": "Toss with oil and salt and spread in one layer. Roast about 25 minutes, shaking the tray halfway through.",
+        "uses": [
+          1,
+          4
+        ],
+        "timer": 25
+      },
+      {
+        "sr": "Pospi paprikom i kuminom dok su vruće, pa ostavi da se ohlade.",
+        "en": "Toss with paprika and cumin while hot and let cool.",
+        "uses": [
+          2,
+          3
+        ],
+        "timer": 0
+      }
+    ],
+    "photo": "assets/photos/roast-chickpeas.jpg"
+  },
+  {
+    "id": "apple-oat",
+    "sr": "Ovseni kolačići sa jabukom",
+    "en": "Apple oat cookies",
+    "descSr": "Meki kolačići sa jabukom i cimetom.",
+    "descEn": "Soft cookies with apple and cinnamon.",
+    "servings": 4,
+    "slot": "snack",
+    "cuisine": "international",
+    "prep": 12,
+    "cook": 18,
+    "difficulty": "easy",
+    "vegetarian": true,
+    "budget": true,
+    "starter": true,
+    "reviewed": true,
+    "equipment": [
+      "oven",
+      "tray",
+      "bowl"
+    ],
+    "allergens": [
+      "egg",
+      "gluten",
+      "milk"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "quantity": 155.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "flour",
+        "quantity": 90.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "apple",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": [
+          "pear"
+        ]
+      },
+      {
+        "ingredient": "butter",
+        "quantity": 75.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "sugar",
+        "quantity": 70.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "egg",
+        "quantity": 1.0,
+        "unit": "pcs",
+        "alternatives": []
+      },
+      {
+        "ingredient": "baking",
+        "quantity": 4.0,
+        "unit": "g",
+        "alternatives": []
+      },
+      {
+        "ingredient": "cinnamon",
+        "quantity": 3.0,
+        "unit": "g",
+        "alternatives": []
+      }
+    ],
+    "steps": [
+      {
+        "sr": "Zagrej rernu na 180 °C. Pomešaj ovsene pahuljice, brašno, prašak za pecivo i cimet.",
+        "en": "Heat oven to 180 °C. Mix oats, flour, baking powder and cinnamon.",
+        "uses": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Izmuti omekšali maslac sa šećerom i jajetom. Dodaj narendanu jabuku i suvu smesu.",
+        "en": "Beat soft butter with sugar and egg. Stir in grated apple and the dry mixture.",
+        "uses": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "timer": 0
+      },
+      {
+        "sr": "Stavi 12 gomilica na obložen pleh, blago spljošti i peci 16–18 minuta. Ohladi na rešetki.",
+        "en": "Scoop 12 portions onto a lined tray, flatten slightly and bake 16–18 minutes. Cool on a rack.",
+        "uses": [],
+        "timer": 18
+      }
+    ],
+    "photo": "assets/photos/apple-oat.jpg"
+  }
+]

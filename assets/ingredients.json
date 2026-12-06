@@ -1,0 +1,1089 @@
+[
+  {
+    "id": "salt",
+    "sr": "So",
+    "en": "Salt",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "pepper",
+    "sr": "Biber",
+    "en": "Black pepper",
+    "category": "spices",
+    "allergens": [],
+    "aliases": [
+      "crni biber"
+    ]
+  },
+  {
+    "id": "oil",
+    "sr": "Maslinovo ulje",
+    "en": "Olive oil",
+    "category": "spices",
+    "allergens": [],
+    "aliases": [
+      "ulje"
+    ]
+  },
+  {
+    "id": "sunflower",
+    "sr": "Suncokretovo ulje",
+    "en": "Sunflower oil",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "water",
+    "sr": "Voda",
+    "en": "Water",
+    "category": "drinks",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "egg",
+    "sr": "Jaje",
+    "en": "Egg",
+    "category": "dairy",
+    "allergens": [
+      "egg"
+    ],
+    "aliases": [
+      "jaja",
+      "eggs"
+    ]
+  },
+  {
+    "id": "milk",
+    "sr": "Mleko",
+    "en": "Milk",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "mlijeko"
+    ]
+  },
+  {
+    "id": "yogurt",
+    "sr": "Jogurt",
+    "en": "Plain yogurt",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "id": "greek",
+    "sr": "Grčki jogurt",
+    "en": "Greek yogurt",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "butter",
+    "sr": "Maslac",
+    "en": "Butter",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "puter"
+    ]
+  },
+  {
+    "id": "feta",
+    "sr": "Beli sir",
+    "en": "Feta",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "sir",
+      "feta cheese",
+      "beli kravlji sir"
+    ]
+  },
+  {
+    "id": "mozzarella",
+    "sr": "Mocarela",
+    "en": "Mozzarella",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "mocarela sir"
+    ]
+  },
+  {
+    "id": "cheddar",
+    "sr": "Kačkavalj",
+    "en": "Cheddar",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "cheese",
+      "žuti sir"
+    ]
+  },
+  {
+    "id": "parmesan",
+    "sr": "Parmezan",
+    "en": "Parmesan",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "vegetarianhard",
+    "sr": "Vegetarijanski tvrdi sir",
+    "en": "Vegetarian hard cheese",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "freshcheese",
+    "sr": "Mladi sir",
+    "en": "Cottage cheese",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "cream",
+    "sr": "Pavlaka za kuvanje",
+    "en": "Cooking cream",
+    "category": "dairy",
+    "allergens": [
+      "milk"
+    ],
+    "aliases": [
+      "cream"
+    ]
+  },
+  {
+    "id": "flour",
+    "sr": "Pšenično brašno",
+    "en": "Wheat flour",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "brašno",
+      "flour"
+    ]
+  },
+  {
+    "id": "cornmeal",
+    "sr": "Kukuruzno brašno",
+    "en": "Cornmeal",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "oats",
+    "sr": "Ovsene pahuljice",
+    "en": "Rolled oats",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "oats",
+      "ovas"
+    ]
+  },
+  {
+    "id": "rice",
+    "sr": "Pirinač",
+    "en": "Rice",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "riža",
+      "pirinac"
+    ]
+  },
+  {
+    "id": "risotto",
+    "sr": "Arborio pirinač",
+    "en": "Arborio rice",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "pasta",
+    "sr": "Testenina",
+    "en": "Pasta",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "tjestenina",
+      "makarone",
+      "špagete",
+      "spaghetti"
+    ]
+  },
+  {
+    "id": "tortilla",
+    "sr": "Pšenična tortilja",
+    "en": "Flour tortilla",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "tortilje",
+      "tortilla"
+    ]
+  },
+  {
+    "id": "bread",
+    "sr": "Hleb",
+    "en": "Bread",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "kruh",
+      "hljeb",
+      "toast"
+    ]
+  },
+  {
+    "id": "wholebread",
+    "sr": "Integralni hleb",
+    "en": "Wholegrain bread",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "whole wheat bread"
+    ]
+  },
+  {
+    "id": "pita",
+    "sr": "Pita lepinja",
+    "en": "Pita bread",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "pita bread",
+      "lepinja"
+    ]
+  },
+  {
+    "id": "filo",
+    "sr": "Kore za pitu",
+    "en": "Filo pastry",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": [
+      "kore"
+    ]
+  },
+  {
+    "id": "yeast",
+    "sr": "Suvi kvasac",
+    "en": "Instant yeast",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "baking",
+    "sr": "Prašak za pecivo",
+    "en": "Baking powder",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "sugar",
+    "sr": "Šećer",
+    "en": "Sugar",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "honey",
+    "sr": "Med",
+    "en": "Honey",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "maple",
+    "sr": "Javorov sirup",
+    "en": "Maple syrup",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "jam",
+    "sr": "Džem",
+    "en": "Jam",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "pekmez"
+    ]
+  },
+  {
+    "id": "peanut",
+    "sr": "Kikiriki puter",
+    "en": "Peanut butter",
+    "category": "pantry",
+    "allergens": [
+      "peanuts"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "cinnamon",
+    "sr": "Cimet",
+    "en": "Cinnamon",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "paprika",
+    "sr": "Mlevena slatka paprika",
+    "en": "Sweet paprika",
+    "category": "spices",
+    "allergens": [],
+    "aliases": [
+      "aleva paprika"
+    ]
+  },
+  {
+    "id": "oregano",
+    "sr": "Origano",
+    "en": "Oregano",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "cumin",
+    "sr": "Kumin",
+    "en": "Cumin",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "curry",
+    "sr": "Kari u prahu",
+    "en": "Curry powder",
+    "category": "spices",
+    "allergens": [
+      "mustard"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "bay",
+    "sr": "Lovorov list",
+    "en": "Bay leaf",
+    "category": "spices",
+    "allergens": [],
+    "aliases": [
+      "lovor"
+    ]
+  },
+  {
+    "id": "soy",
+    "sr": "Soja sos",
+    "en": "Soy sauce",
+    "category": "spices",
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "aliases": [
+      "sojin sos"
+    ]
+  },
+  {
+    "id": "mustard",
+    "sr": "Senf",
+    "en": "Mustard",
+    "category": "spices",
+    "allergens": [
+      "mustard"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "vinegar",
+    "sr": "Vinsko sirće",
+    "en": "Wine vinegar",
+    "category": "spices",
+    "allergens": [
+      "sulfites"
+    ],
+    "aliases": [
+      "sirće"
+    ]
+  },
+  {
+    "id": "tahini",
+    "sr": "Tahini",
+    "en": "Tahini",
+    "category": "spices",
+    "allergens": [
+      "sesame"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "vanilla",
+    "sr": "Ekstrakt vanile",
+    "en": "Vanilla extract",
+    "category": "spices",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "tomato",
+    "sr": "Paradajz",
+    "en": "Tomato",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "rajčica",
+      "tomatoes"
+    ]
+  },
+  {
+    "id": "cannedtomato",
+    "sr": "Paradajz iz konzerve",
+    "en": "Canned tomatoes",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "passata",
+    "sr": "Pasirani paradajz",
+    "en": "Tomato passata",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "paradajz sos"
+    ]
+  },
+  {
+    "id": "onion",
+    "sr": "Crni luk",
+    "en": "Onion",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "luk",
+      "onions"
+    ]
+  },
+  {
+    "id": "redonion",
+    "sr": "Crveni luk",
+    "en": "Red onion",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "garlic",
+    "sr": "Beli luk",
+    "en": "Garlic",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "češnjak"
+    ]
+  },
+  {
+    "id": "bell",
+    "sr": "Sveža paprika",
+    "en": "Bell pepper",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "paprika",
+      "bell peppers"
+    ]
+  },
+  {
+    "id": "carrot",
+    "sr": "Šargarepa",
+    "en": "Carrot",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "mrkva",
+      "carrots"
+    ]
+  },
+  {
+    "id": "celery",
+    "sr": "Stabljika celera",
+    "en": "Celery stalk",
+    "category": "produce",
+    "allergens": [
+      "celery"
+    ],
+    "aliases": [
+      "celer"
+    ]
+  },
+  {
+    "id": "potato",
+    "sr": "Krompir",
+    "en": "Potato",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "krumpir",
+      "potatoes"
+    ]
+  },
+  {
+    "id": "sweetpotato",
+    "sr": "Batat",
+    "en": "Sweet potato",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "spinach",
+    "sr": "Spanać",
+    "en": "Spinach",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "spinach leaves"
+    ]
+  },
+  {
+    "id": "cabbage",
+    "sr": "Kupus",
+    "en": "Cabbage",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "sourcabbage",
+    "sr": "Listovi kiselog kupusa",
+    "en": "Fermented cabbage leaves",
+    "category": "fridge",
+    "allergens": [],
+    "aliases": [
+      "kiseli kupus"
+    ]
+  },
+  {
+    "id": "broccoli",
+    "sr": "Brokoli",
+    "en": "Broccoli",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "brokula"
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "sr": "Karfiol",
+    "en": "Cauliflower",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "zucchini",
+    "sr": "Tikvica",
+    "en": "Zucchini",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "tikvice",
+      "courgette"
+    ]
+  },
+  {
+    "id": "eggplant",
+    "sr": "Patlidžan",
+    "en": "Eggplant",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "aubergine"
+    ]
+  },
+  {
+    "id": "cucumber",
+    "sr": "Krastavac",
+    "en": "Cucumber",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "lettuce",
+    "sr": "Zelena salata",
+    "en": "Lettuce",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "mushroom",
+    "sr": "Šampinjoni",
+    "en": "Button mushrooms",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "pečurke",
+      "mushrooms"
+    ]
+  },
+  {
+    "id": "parsley",
+    "sr": "Peršun",
+    "en": "Parsley",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "peršin"
+    ]
+  },
+  {
+    "id": "dill",
+    "sr": "Mirođija",
+    "en": "Dill",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "kopar"
+    ]
+  },
+  {
+    "id": "basil",
+    "sr": "Bosiljak",
+    "en": "Basil",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "lemon",
+    "sr": "Limun",
+    "en": "Lemon",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "lemons"
+    ]
+  },
+  {
+    "id": "lime",
+    "sr": "Limeta",
+    "en": "Lime",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "apple",
+    "sr": "Jabuka",
+    "en": "Apple",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "jabuke"
+    ]
+  },
+  {
+    "id": "pear",
+    "sr": "Kruška",
+    "en": "Pear",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "kruške"
+    ]
+  },
+  {
+    "id": "banana",
+    "sr": "Banana",
+    "en": "Banana",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "banane"
+    ]
+  },
+  {
+    "id": "berries",
+    "sr": "Bobičasto voće",
+    "en": "Mixed berries",
+    "category": "freezer",
+    "allergens": [],
+    "aliases": [
+      "šumsko voće"
+    ]
+  },
+  {
+    "id": "strawberry",
+    "sr": "Jagode",
+    "en": "Strawberries",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "jagoda"
+    ]
+  },
+  {
+    "id": "orange",
+    "sr": "Pomorandža",
+    "en": "Orange",
+    "category": "produce",
+    "allergens": [],
+    "aliases": [
+      "naranča"
+    ]
+  },
+  {
+    "id": "avocado",
+    "sr": "Avokado",
+    "en": "Avocado",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "olives",
+    "sr": "Masline",
+    "en": "Olives",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "beans",
+    "sr": "Kuvani beli pasulj",
+    "en": "Cooked white beans",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "beli pasulj",
+      "white beans"
+    ]
+  },
+  {
+    "id": "blackbeans",
+    "sr": "Kuvani crni pasulj",
+    "en": "Cooked black beans",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "black beans"
+    ]
+  },
+  {
+    "id": "chickpeas",
+    "sr": "Kuvane leblebije",
+    "en": "Cooked chickpeas",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "leblebije",
+      "slanutak",
+      "chickpeas"
+    ]
+  },
+  {
+    "id": "lentils",
+    "sr": "Crveno sočivo",
+    "en": "Red lentils",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": [
+      "sočivo",
+      "leća",
+      "lentils"
+    ]
+  },
+  {
+    "id": "peas",
+    "sr": "Zamrznuti grašak",
+    "en": "Frozen peas",
+    "category": "freezer",
+    "allergens": [],
+    "aliases": [
+      "grašak",
+      "peas"
+    ]
+  },
+  {
+    "id": "corn",
+    "sr": "Kukuruz iz konzerve",
+    "en": "Canned corn",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "coconut",
+    "sr": "Kokosovo mleko",
+    "en": "Coconut milk",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "broth",
+    "sr": "Povrtni bujon",
+    "en": "Vegetable stock",
+    "category": "pantry",
+    "allergens": [
+      "celery"
+    ],
+    "aliases": [
+      "bujon",
+      "stock"
+    ]
+  },
+  {
+    "id": "chicken",
+    "sr": "Pileći file",
+    "en": "Chicken breast",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "piletina",
+      "chicken"
+    ]
+  },
+  {
+    "id": "thigh",
+    "sr": "Pileći batak bez kosti",
+    "en": "Boneless chicken thighs",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "batak"
+    ]
+  },
+  {
+    "id": "turkey",
+    "sr": "Mlevena ćuretina",
+    "en": "Ground turkey",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "ćuretina",
+      "turkey"
+    ]
+  },
+  {
+    "id": "beef",
+    "sr": "Mlevena junetina",
+    "en": "Ground beef",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "mleveno meso",
+      "junetina",
+      "minced beef"
+    ]
+  },
+  {
+    "id": "stewbeef",
+    "sr": "Junetina u kockama",
+    "en": "Diced stew beef",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "beef cubes"
+    ]
+  },
+  {
+    "id": "pork",
+    "sr": "Mlevena svinjetina",
+    "en": "Ground pork",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "svinjetina"
+    ]
+  },
+  {
+    "id": "ham",
+    "sr": "Kuvana šunka",
+    "en": "Cooked ham",
+    "category": "meat",
+    "allergens": [],
+    "aliases": [
+      "šunka",
+      "ham"
+    ]
+  },
+  {
+    "id": "salmon",
+    "sr": "File lososa",
+    "en": "Salmon fillet",
+    "category": "meat",
+    "allergens": [
+      "fish"
+    ],
+    "aliases": [
+      "losos",
+      "salmon"
+    ]
+  },
+  {
+    "id": "trout",
+    "sr": "File pastrmke",
+    "en": "Trout fillet",
+    "category": "meat",
+    "allergens": [
+      "fish"
+    ],
+    "aliases": [
+      "pastrmka",
+      "trout"
+    ]
+  },
+  {
+    "id": "tuna",
+    "sr": "Tunjevina iz konzerve",
+    "en": "Canned tuna",
+    "category": "meat",
+    "allergens": [
+      "fish"
+    ],
+    "aliases": [
+      "tunjevina",
+      "tuna"
+    ]
+  },
+  {
+    "id": "tofu",
+    "sr": "Čvrsti tofu",
+    "en": "Firm tofu",
+    "category": "fridge",
+    "allergens": [
+      "soy"
+    ],
+    "aliases": [
+      "tofu"
+    ]
+  },
+  {
+    "id": "bulgur",
+    "sr": "Bulgur",
+    "en": "Bulgur",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "couscous",
+    "sr": "Kuskus",
+    "en": "Couscous",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "breadcrumbs",
+    "sr": "Prezle",
+    "en": "Breadcrumbs",
+    "category": "pantry",
+    "allergens": [
+      "gluten"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "walnut",
+    "sr": "Orasi",
+    "en": "Walnuts",
+    "category": "pantry",
+    "allergens": [
+      "nuts"
+    ],
+    "aliases": [
+      "orah"
+    ]
+  },
+  {
+    "id": "cocoa",
+    "sr": "Kakao",
+    "en": "Cocoa powder",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "chia",
+    "sr": "Čia semenke",
+    "en": "Chia seeds",
+    "category": "pantry",
+    "allergens": [],
+    "aliases": []
+  },
+  {
+    "id": "ginger",
+    "sr": "Đumbir",
+    "en": "Ginger",
+    "category": "produce",
+    "allergens": [],
+    "aliases": []
+  }
+]
